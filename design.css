@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: system-ui;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #111;
+  color: #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.section {
+  padding: 70px 40px;
+}
+
+.light {
+  background: #f3f4f6;
+}
+
+.skill-list span {
+  display: inline-block;
+  background: #222;
+  color: #fff;
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 20px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #000000;
+  color: rgb(48, 62, 40);
+}
+
+
